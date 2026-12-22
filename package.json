@@ -1,0 +1,6 @@
+{
+  "name": "citations-philo", "private": true,
+  "description": "Mémoriser des citations de français-philosophie (BCPST), en répétition espacée.",
+  "scripts": { "data": "python3 tools/build_data.py", "serve": "python3 -m http.server 8765 --directory www", "test": "node tools/verif_test.cjs && node tools/smoke.cjs /tmp" },
+  "devDependencies": { "playwright-core": "^1.56.1" }
+}

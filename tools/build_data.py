@@ -1,0 +1,166 @@
+"""Construit www/data/citations.json. Statuts : src = texte contrôlé en ligne ; cours = recopié du cours/polycopié
+(traduction au programme, non contrôlable en ligne) ; verif = attribution ou formulation douteuse, exclue des révisions."""
+import json, pathlib, re, unicodedata
+THEMES = {
+ 'insp': 'Inspiration, don et génie', 'trav': 'Travail, métier et règles', 'imit': 'Imitation et vérité',
+ 'orig': 'Originalité et rupture', 'sinc': 'Sincérité et vision personnelle', 'cond': 'Conditions matérielles et sociales',
+ 'publ': 'Public et jugement', 'folie': 'Échec, folie et souffrance', 'sens': 'Pouvoirs et buts de l’art', 'soi': 'Création de soi et liberté'}
+ION, REP, OEU, LIEU = 'Ion', 'La République, livre X', 'L’Œuvre', 'Un lieu à soi'
+P, Z, W = 'Platon', 'Émile Zola', 'Virginia Woolf'
+Q = []
+def o(a, w, ref, th, idea, text, st='cours', who='', note=''):
+    Q.append(dict(type='oeuvre', author=a, work=w, ref=ref, themes=th.split(), idea=idea, text=text, status=st, who=who, note=note))
+def m(a, w, th, idea, text, st, note=''):
+    Q.append(dict(type='amorce', author=a, work=w, ref='', themes=th.split(), idea=idea, text=text, status=st, who='', note=note))
+
+# ---------- Platon ----------
+o(P, ION, 'p. 66', 'insp trav', 'Le rhapsode n’a aucune compétence véritable.', 'Tu es impuissant à parler d’Homère en vertu d’un art ou d’une science.', who='Socrate')
+o(P, ION, 'p. 71', 'insp', 'Le talent d’Ion vient d’ailleurs que de lui.', 'C’est une puissance divine qui te met en mouvement.', who='Socrate')
+o(P, ION, 'p. 72', 'insp', 'La Muse est la source de l’inspiration.', 'La Muse, à elle seule, transforme les hommes en inspirés du dieu.', who='Socrate', note='Le cours écrit « inspirés de dieu » : à relire dans ton édition, p. 72.')
+o(P, ION, '534c, p. 76', 'insp trav', 'La poésie n’est pas un savoir-faire.', 'Ce n’est pas grâce à un art que les poètes profèrent leurs poèmes, mais grâce à une puissance divine.', who='Socrate')
+o(P, ION, '534d, p. 76', 'insp', 'Le vrai locuteur du poème est le dieu.', 'C’est le dieu lui-même qui parle et qui, par l’intermédiaire de ces hommes, nous fait entendre sa voix.', who='Socrate')
+o(P, ION, '534e, p. 77', 'insp orig', 'Les beaux poèmes ne viennent pas des hommes.', 'Ces beaux poèmes ne sont pas œuvres humaines […] mais […] ils sont œuvres divines et viennent des dieux.', who='Socrate')
+o(P, ION, '534e, p. 77', 'insp orig', 'Le poète n’est qu’un intermédiaire possédé.', 'Les poètes ne sont rien que les interprètes des dieux, et chacun d’eux est possédé par le dieu qui s’empare de lui.', who='Socrate')
+o(P, ION, 'p. 95', 'trav', 'Toute compétence porte sur un objet propre.', 'Ces deux arts étant différents, ils connaîtront des choses différentes.', who='Socrate')
+o(P, ION, 'p. 81', 'publ insp', 'L’inspiration se transmet jusqu’au public, comme par un aimant.', 'Le spectateur dont tu parles est le dernier de ces anneaux dont je disais qu’ils tirent leur puissance de la pierre d’Héraclée.', who='Socrate')
+o(P, ION, '534b', 'insp', 'Le poète est inspiré et non savant.', 'Le poète est une chose légère, ailée et sacrée.', 'verif', 'Socrate', 'Ta fiche ne donne pas la traduction au programme (Monique Canto). Recopie la phrase de ton édition, en 534b, avant de l’apprendre.')
+o(P, REP, '595c, p. 174', 'imit publ', 'La vérité passe avant l’admiration pour Homère.', 'Le respect pour un homme ne doit pas passer avant le respect pour la vérité.', who='Socrate')
+o(P, REP, '598b, p. 182', 'imit', 'L’imitation est loin de la vérité.', 'L’art de l’imitation est donc bien éloigné du vrai, et c’est apparemment pour cette raison qu’il peut façonner toutes choses.', who='Socrate')
+o(P, REP, '598b, p. 182', 'imit', 'L’imitation ne saisit qu’un fragment d’apparence.', 'Pour chacune, en effet, il n’atteint qu’une petite partie, et cette partie n’est elle-même qu’un simulacre.', who='Socrate')
+o(P, REP, '598b, p. 182', 'imit', 'Question clé : que copie le peintre ?', 'La peinture est-elle une imitation de l’apparence ou de la vérité ?', who='Socrate')
+o(P, REP, 'p. 182', 'imit publ', 'Le bon peintre trompe les naïfs.', 'S’il est bon peintre, il trompera les enfants et les gens qui n’ont pas toutes leurs facultés.', who='Socrate')
+o(P, REP, '597d, p. 179', 'imit', 'Seul le dieu crée le lit véritable.', 'Il a produit ce lit qui est par nature unique.', who='Socrate, à propos du dieu')
+o(P, REP, 'p. 189', 'trav imit', 'Le poète ne connaît pas ce qu’il représente.', 'L’expert en poésie, à l’aide de mots et de phrases, émaillera chaque art des couleurs qui lui conviennent, sans connaître rien d’autre que l’art d’imiter.', who='Socrate')
+o(P, REP, 'p. 205', 'sens cond', 'La cité n’admet qu’une poésie utile à la vertu.', 'Les hymnes aux dieux et les éloges des gens vertueux seront la seule poésie que nous admettrons dans notre cité.', who='Socrate')
+o(P, REP, 'p. 206', 'sens', 'La poésie peut revenir si elle se justifie.', 'Il serait donc juste qu’elle revienne à cette condition, quand elle aura réussi à produire sa justification.', who='Socrate')
+
+# ---------- Zola (texte contrôlé sur Wikisource) ----------
+def z(ref, th, idea, text, who='', note=''): o(Z, OEU, ref, th, idea, text, 'src', who, note)
+z('chap. 2, p. 93-94', 'sinc orig', 'L’art vient de l’artiste lui-même, pas des modèles.', 'Est-ce que, en art, il y avait autre chose que de donner ce qu’on avait dans le ventre ?', 'Claude')
+z('chap. 2, p. 94', 'orig', 'Une œuvre modeste mais neuve suffit à bouleverser l’art.', 'Le jour venait où une seule carotte originale serait grosse d’une révolution.', 'Claude')
+z('chap. 2, p. 96', 'orig', 'La peinture romantique a fait son temps.', 'Le grand décor romantique de Delacroix craque et s’effondre.', 'Claude')
+z('chap. 2, p. 97', 'orig imit', 'Le manifeste du plein air.', 'Il faut peut-être le soleil, il faut le plein air, une peinture claire et jeune, les choses et les êtres tels qu’ils se comportent dans de la vraie lumière.', 'Claude')
+z('chap. 2, p. 97', 'imit sinc', 'La vérité déborde ce qu’enseignent les maîtres.', 'Leurs idées m’exaspèrent, il me semble que la vérité est plus large.', 'Sandoz')
+z('chap. 2', 'sens folie', 'L’ambition démesurée de l’artiste.', 'Ah ! tout voir et tout peindre !', 'Claude')
+z('chap. 2, p. 102', 'trav orig', 'L’École rend conformiste.', 'Ah ! ils te crétinisent raide à l’École, tu n’étais pas si bête !', 'Claude à Dubuche')
+z('p. 109', 'folie', 'Le peintre ne maîtrise plus sa main.', 'Ses mains cessaient-elles d’être à lui, puisqu’elles refusaient de lui obéir ?', 'Claude (récit)')
+z('p. 149', 'trav imit', 'L’académisme corrige la nature.', 'Si elle les a comme ça, elle a tort.', 'Mazel, rapporté par Fagerolles')
+z('p. 150', 'trav sinc', 'Il faut un métier, mais pas la vision d’un autre.', 'On doit apprendre son métier. Seulement, ce n’est guère bon de l’apprendre sous la férule de professeurs qui vous entrent de force dans la caboche leur vision à eux.', 'Claude')
+z('p. 199', 'sens publ', 'Un chef-d’œuvre vaut plus que la vie.', 'Je donnerais dix ans de ma vie, pour avoir peint votre grande coquine de femme.', 'Bongrand à Claude')
+z('chap. 5, p. 206', 'orig sinc', 'La fausse originalité côtoie la maladresse.', 'Les simples niais restés dans le tas avec les fanfarons de l’originalité.', 'le narrateur')
+z('chap. 5, p. 212', 'publ', 'La foule se moque de ce qui est neuf.', 'La somme d’âneries, de réflexions saugrenues, de ricanements stupides et mauvais, que la vue d’une œuvre originale peut tirer à l’imbécillité bourgeoise.', 'le narrateur')
+z('p. 221', 'publ', 'Le goût du public s’éduque.', 'Le public rit, il faut faire l’éducation du public.', 'Claude', 'Ton cours écrit « quand le public rit ». Le texte de Wikisource n’a pas « quand » : regarde ton édition, p. 221.')
+z('chap. 6, p. 249', 'publ imit', 'L’habitude empêche de voir.', 'Elle ne se rendait pas, condamnait la réalité : il ne pouvait y avoir des arbres bleus dans la nature.', 'Christine (récit)')
+z('p. 257', 'imit sens', 'Le programme naturaliste.', 'Étudier l’homme tel qu’il est, non plus leur pantin métaphysique, mais l’homme physiologique, déterminé par le milieu, agissant sous le jeu de tous ses organes.', 'Sandoz')
+z('p. 288', 'orig', 'Le succès de Fagerolles est un pillage.', 'En voilà un qui vous pille !', 'Bongrand', 'Ton cours écrit « qui nous pille ». Le texte de Wikisource porte « qui vous pille » : regarde ton édition, p. 288.')
+z('p. 320', 'folie insp', 'Le génie dépossède l’artiste de lui-même.', 'Étaient-ce donc ses yeux, étaient-ce ses mains qui cessaient de lui appartenir ?', 'Claude (récit)', 'La phrase continue après « appartenir » : écris […] à la fin dans ta copie.')
+z('chap. 9, p. 357', 'folie trav', 'Claude sait commencer, pas achever.', 'C’était sa continuelle histoire, il se dépensait d’un coup, en un élan magnifique ; puis, il n’arrivait pas à faire sortir le reste, il ne savait pas finir.', 'le narrateur')
+z('p. 375', 'trav', 'La croyance aux secrets d’atelier.', 'Claude en arrivait à une sorte de superstition, à une croyance dévote aux procédés.', 'le narrateur')
+z('chap. 9, p. 376', 'trav sinc', 'La théorie envahit la peinture.', 'La science entrait dans la peinture, une méthode était créée pour l’observation logique.', 'le narrateur')
+z('chap. 9, p. 377', 'sinc orig folie', 'Quand l’originalité devient système.', 'Son originalité de notation, si claire, si vibrante de soleil, tournait à la gageure, à un renversement de toutes les habitudes de l’œil.', 'le narrateur')
+z('chap. 9, p. 377', 'folie', 'La recherche mène au bord du gouffre.', 'La folie semblait au bout.', 'le narrateur')
+z('chap. 12, p. 522', 'trav orig', 'Le génie déforme ce qu’il a appris.', 'Jamais ils ne comprendront que ce qu’on apporte, lorsqu’on a la gloire d’apporter quelque chose, déforme ce qu’on apprend.', 'Sandoz', 'Il manquait un « que » dans ton cours.')
+z('chap. 12, p. 522', 'trav orig', 'Le bon élève n’ose rien.', 'Ah ! les niais, les bons élèves au sang pauvre, incapables d’une incorrection !', 'Sandoz')
+z('chap. 12, p. 524', 'folie insp', 'Le génie est une anomalie du corps.', 'Ravagé par cette lésion trop forte du génie, trois grammes en moins ou trois grammes en plus.', 'Sandoz, à propos de Claude')
+
+# ---------- Woolf ----------
+def w(ref, th, idea, text, note=''): o(W, LIEU, ref, th, idea, text, 'cours', '', note)
+w('p. 26', 'cond', 'La thèse du livre.', 'Une femme doit avoir de l’argent et un lieu à elle si elle veut écrire de la fiction.')
+w('p. 160', 'cond', 'La thèse matérialiste, chiffrée.', 'Il est nécessaire d’avoir cinq cents livres de rente par an et un lieu dont la porte ferme à clef si l’on veut écrire de la fiction ou de la poésie.')
+w('p. 27', 'imit', 'La fiction dit plus vrai que l’exposé.', 'La fiction est ici susceptible de contenir plus de vérité que les faits.')
+w('p. 28', 'insp', 'L’idée naissante semble dérisoire.', 'Hélas, posée sur l’herbe, ma petite pensée paraissait bien insignifiante ; le genre de poisson qu’un bon pêcheur remet à l’eau.')
+w('p. 84', 'cond trav', 'Judith Shakespeare est privée d’instruction.', 'Mais elle ne fut pas envoyée à l’école. Elle n’eut pas l’occasion d’apprendre la grammaire et la logique, ne parlons pas de lire Horace et Virgile.')
+w('p. 97', 'insp', 'L’esprit créateur est incandescent.', 'L’esprit de l’artiste, afin d’accomplir jusqu’au bout le prodigieux effort de libérer de façon pleine et entière le travail qui est en lui, doit être incandescent.')
+w('p. 97', 'insp', 'Le génie reste un mystère.', 'Nous ne savons rien sur l’état d’esprit de Shakespeare.')
+w('p. 93', 'publ cond', 'Le préjugé pèse sur les créatrices.', 'Il y avait un énorme corpus d’opinion masculine appuyant l’idée qu’on ne pouvait rien attendre intellectuellement d’une femme.')
+w('p. 117', 'publ sinc', 'Le lecteur sent si l’œuvre est vraie.', 'La Nature semble, très bizarrement, nous avoir pourvues d’une lumière interne par laquelle juger si le romancier est intègre ou non.')
+w('p. 117', 'insp sens', 'Le génie révèle ce qui était en nous.', 'Un schéma qui ne demande qu’à être porté au feu du génie pour devenir visible.')
+w('p. 117', 'sens publ', 'Lire un chef-d’œuvre, c’est se reconnaître.', 'Mais c’est ce que j’ai toujours senti et connu et désiré !')
+w('p. 119', 'sinc cond', 'Céder au jugement d’autrui abîme l’œuvre.', 'L’autrice a altéré ses valeurs par soumission à l’opinion des autres.')
+w('p. 120', 'sinc cond', 'Austen et Emily Brontë écrivent à leur manière.', 'Elles écrivaient comme écrivent les femmes, pas comme les hommes écrivent.')
+w('p. 122', 'soi cond', 'L’esprit créateur est libre.', 'Il n’y a ni porte, ni serrure, ni verrou que vous puissiez mettre sur la liberté de mon esprit.')
+w('p. 123', 'orig trav', 'Austen invente sa propre phrase.', 'Jane Austen a regardé l’arme et en a ri, et elle a conçu une phrase parfaitement naturelle et harmonieuse, adaptée à son propre usage.')
+w('p. 124', 'orig cond', 'Le roman, genre neuf, s’offre aux femmes.', 'Le roman seul était assez jeune pour être malléable entre ses mains.')
+w('p. 128', 'orig', 'Rompre n’a de valeur que pour créer.', 'Elle a entièrement le droit de faire les deux si elle le fait non par intérêt pour la casse, mais par intérêt pour la création.')
+w('p. 152', 'insp', 'L’esprit androgyne est l’esprit créateur.', 'Naturellement créatif, incandescent et uni.')
+w('p. 162', 'sinc', 'Écrire selon son désir suffit.', 'Tant que vous écrivez ce que vous avez envie d’écrire, c’est tout ce qui compte.')
+w('p. 162', 'sinc', 'Trahir sa vision est la pire faute.', 'Sacrifier un cheveu de votre vision, une nuance de sa couleur, en déférence à quelque maître […], voilà la tricherie la plus abjecte.')
+
+# ---------- Amorces ----------
+K = 'Critique de la faculté de juger'
+m('Emmanuel Kant', K + ', § 46', 'insp trav', 'Le génie est un don qui crée la règle.', 'Le génie est le talent (don naturel) qui donne à l’art ses règles.', 'cours', 'Traduction de ton polycopié. Ta fiche en donnait une autre : apprends-en une seule.')
+m('Emmanuel Kant', K + ', § 46', 'insp', 'Le génie ne sait pas expliquer ce qu’il fait.', 'Le génie est donc incapable de décrire lui-même ou d’indiquer scientifiquement comment il donne naissance à son produit.', 'cours')
+m('Emmanuel Kant', K + ', § 47', 'insp trav', 'Le génie ne s’enseigne pas.', 'Il ne le sait pas lui-même, et dès lors ne peut non plus l’enseigner à personne.', 'cours')
+m('Victor Hugo', 'Les Contemplations, « Réponse à un acte d’accusation »', 'orig', 'Créer, c’est faire la révolution dans la langue.', 'Je fis souffler un vent révolutionnaire. Je mis un bonnet rouge au vieux dictionnaire.', 'src', 'Il manquait « vieux » dans ton cours : sans lui, l’alexandrin n’a que onze syllabes.')
+m('La Bible', 'Genèse, I, 1', 'insp', 'La création au sens propre n’appartient qu’à Dieu.', 'Au commencement, Dieu créa le ciel et la terre.', 'src')
+m('Charles Baudelaire', 'Le Peintre de la vie moderne', 'insp', 'Le génie garde un regard d’enfant.', 'Le génie n’est que l’enfance retrouvée à volonté.', 'src', 'Ta fiche indiquait Les Paradis artificiels : la phrase est dans Le Peintre de la vie moderne, III.')
+m('Charles Baudelaire', 'Curiosités esthétiques (Exposition universelle, 1855)', 'orig publ', 'La beauté déroute.', 'Le beau est toujours bizarre.', 'src')
+m('Arthur Rimbaud', 'Lettre à Paul Demeny, 15 mai 1871', 'soi insp', 'Le créateur devient autre que lui-même.', 'Je est un autre.', 'src')
+m('Arthur Rimbaud', 'Lettre à Paul Demeny, 15 mai 1871', 'insp folie', 'Le poète force son regard pour voir l’inconnu.', 'Le Poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens.', 'src')
+m('Aristote', 'Poétique, chap. 9', 'imit sens', 'La fiction atteint le général, l’histoire le particulier.', 'La poésie est quelque chose de plus philosophique et de plus élevé que l’histoire.', 'src', 'Traduction Ruelle.')
+m('Paul Klee', 'Théorie de l’art moderne', 'imit sens', 'L’art révèle au lieu de copier.', 'L’art ne reproduit pas le visible ; il rend visible.', 'src')
+m('Isaac Newton', 'Lettre à Robert Hooke', 'trav orig', 'On crée à partir de ses prédécesseurs.', 'Si j’ai vu plus loin, c’est en me tenant sur les épaules de géants.', 'src')
+m('Montaigne', 'Essais, III, 13', 'orig imit', 'Toute pensée commente d’autres pensées.', 'Nous ne faisons que nous entregloser.', 'src')
+m('T. S. Eliot', 'La Tradition et le Talent individuel', 'orig', 'Une œuvre n’a de sens qu’au milieu des autres.', 'Aucun artiste n’a, seul, sa signification complète.', 'src', 'Traduction abrégée de « No poet, no artist of any art, has his complete meaning alone ».')
+m('Antoine Lavoisier', 'Traité élémentaire de chimie (1789)', 'imit orig', 'Créer, c’est transformer.', 'Rien ne se crée, ni dans les opérations de l’art, ni dans celles de la nature.', 'src', '« Rien ne se perd, rien ne se crée, tout se transforme » est un résumé postérieur. Voici sa vraie phrase, et elle parle d’art.')
+m('Paul Valéry', 'Au sujet du Cimetière marin (1933)', 'trav folie', 'On n’achève pas une œuvre, on la quitte.', 'Un ouvrage n’est jamais achevé […] mais abandonné.', 'src', 'Ta fiche indiquait Tel quel et « une œuvre » : la source est l’article de 1933.')
+m('Nicolas Boileau', 'L’Art poétique, chant I', 'trav', 'Le travail patient fait l’œuvre.', 'Hâtez-vous lentement ; et, sans perdre courage, / Vingt fois sur le métier remettez votre ouvrage.', 'src')
+m('Émile Zola', 'Mes haines (1866)', 'sinc imit', 'L’art est le réel filtré par une personnalité.', 'Une œuvre d’art est un coin de la création vu à travers un tempérament.', 'src', 'Ta fiche écrivait « L’art est un coin… ». Hors programme malgré l’auteur : à garder pour l’amorce.')
+m('Thomas Edison', 'Propos rapporté', 'trav insp', 'Le travail compte plus que l’idée.', 'Le génie est fait d’un pour cent d’inspiration et de quatre-vingt-dix-neuf pour cent de transpiration.', 'src', 'Propos rapporté : écris « selon une formule attribuée à Edison ».')
+m('Friedrich Nietzsche', 'Ainsi parlait Zarathoustra, Prologue, 5', 'folie insp', 'Le désordre intérieur est fécond.', 'Il faut encore porter en soi un chaos, pour pouvoir mettre au monde une étoile dansante.', 'src')
+m('Jean-Jacques Rousseau', 'Les Confessions, livre I', 'soi sinc', 'L’œuvre dévoile son auteur.', 'Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi.', 'src')
+m('Marcel Proust', 'Le Temps retrouvé', 'soi sens', 'L’œuvre éclaire la vie vécue.', 'La vraie vie, la vie enfin découverte et éclaircie, la seule vie, par conséquent, réellement vécue, c’est la littérature.', 'src')
+m('Albert Camus', 'Le Mythe de Sisyphe', 'soi sens', 'L’œuvre redouble l’expérience.', 'Créer, c’est vivre deux fois.', 'src')
+m('Fiodor Dostoïevski', 'L’Idiot', 'sens', 'La beauté a un pouvoir de salut.', 'La beauté sauvera le monde.', 'src', 'Propos attribué au prince Mychkine par un autre personnage.')
+m('Jean-Paul Sartre', 'Présentation des Temps modernes (1945)', 'sens cond', 'L’écrivain est engagé, qu’il le veuille ou non.', 'L’écrivain est en situation dans son époque.', 'src', 'Ta fiche indiquait Qu’est-ce que la littérature ? : les deux textes sont réunis dans Situations II.')
+m('Henri Bergson', 'L’Évolution créatrice, chap. IV', 'soi', 'Le temps fait surgir du nouveau.', 'Le temps est invention ou il n’est rien du tout.', 'src')
+V = 'verif'
+m('Platon', 'Phèdre', 'insp folie', 'Il existe une folie divine.', 'Il y a une folie qui nous vient des dieux.', V, 'Ressemble à un résumé du passage (244a), pas à une traduction. Recopie une vraie traduction.')
+m('Sigmund Freud', 'Le Créateur littéraire et la fantaisie', 'insp', 'Créer prolonge le jeu.', 'Le poète fait comme l’enfant qui joue.', V, 'Je n’ai pas retrouvé la phrase dans une source en ligne ; vérifie la traduction.')
+m('Oscar Wilde', 'Le Déclin du mensonge', 'imit sens', 'L’art façonne notre vision du réel.', 'La vie imite l’art bien plus que l’art n’imite la vie.', V, 'Idée bien présente chez Wilde, mais traduction non contrôlée.')
+m('Louis Aragon', 'Le Paysan de Paris', 'imit', 'L’extraordinaire surgit dans l’ordinaire.', 'Le merveilleux, c’est la contradiction qui apparaît dans le réel.', V, 'Texte de recueils de citations (« c’est la », et non « est la »). À contrôler dans le livre.')
+m('Pablo Picasso', 'Attribution douteuse', 'orig', 'Créer, c’est s’approprier.', 'Les bons artistes copient, les grands artistes volent.', V, 'Le site Quote Investigator n’a trouvé aucune preuve que Picasso l’ait dit. À éviter en copie.')
+m('Pablo Picasso', 'Attribution non sourcée', 'orig', 'Créer, c’est d’abord détruire.', 'Chaque acte de création est d’abord un acte de destruction.', V, 'Je n’ai pas trouvé de source. Formule attestée proche : « In my case a picture is a sum of destructions » (Wikiquote).')
+m('Henri Matisse', 'Propos rapporté', 'orig sinc', 'Créer suppose de l’audace.', 'La créativité demande du courage.', V, 'Connu seulement par un recueil anglais de 1998, bien après sa mort.')
+m('Gustave Flaubert', 'Correspondance', 'trav', 'La prose n’est jamais définitive.', 'La prose est comme les cheveux : elle repousse toujours.', V, 'Introuvable dans mes recherches. Le site de la Correspondance (université de Rouen) permet de vérifier.')
+m('Friedrich Nietzsche', 'Le Gai Savoir ; Ecce Homo', 'soi', 'Se créer soi-même.', 'Deviens ce que tu es.', V, 'Le sous-titre d’Ecce Homo est « Comment on devient ce que l’on est ». L’impératif, repris de Pindare, serait plutôt dans Le Gai Savoir (§ 270) : à contrôler.')
+m('André Malraux', 'Les Voix du silence', 'sens', 'L’œuvre résiste à la mort.', 'L’art est un anti-destin.', V, 'Très souvent citée avec cette source, mais je n’ai pas pu la contrôler.')
+m('Victor Hugo', 'Source inconnue', 'sens', 'L’œuvre reflète l’âme.', 'L’art, c’est le reflet que renvoie l’âme humaine éblouie de la splendeur du beau.', V, 'Je ne l’ai retrouvée que dans des recueils de citations, pas dans William Shakespeare.')
+m('George Orwell', 'Attribution non sourcée', 'soi', 'L’œuvre dévoile son auteur.', 'Toute œuvre d’art est une sorte de confession.', V, 'Aucune source trouvée. À éviter en copie.')
+m('Hannah Arendt', 'Condition de l’homme moderne', 'soi', 'L’homme peut commencer du nouveau.', 'Les hommes, bien qu’ils doivent mourir, ne sont pas nés pour mourir, mais pour innover.', V, 'Formulation à contrôler dans ton édition : ta fiche écrit « quoique devant mourir ».')
+m('Jean-Paul Sartre', 'L’existentialisme est un humanisme', 'soi', 'L’homme est son propre créateur.', 'L’homme n’est rien d’autre que ce qu’il se fait.', V, 'Très connue, mais je n’ai pas pu contrôler le texte en ligne.')
+
+def slug(s):
+    s = unicodedata.normalize('NFD', s.replace('œ', 'oe').replace('Œ', 'oe')).encode('ascii', 'ignore').decode().lower()
+    return '-'.join(re.findall(r'[a-z0-9]+', s)[:7])
+seen = set()
+for q in Q:
+    q['id'] = slug(q['author'].split()[-1]) + '-' + slug(q['text'])
+    assert q['id'] not in seen, q['id']; seen.add(q['id'])
+    assert all(t in THEMES for t in q['themes'])
+
+# ---------- Sujets d'entraînement : une amorce du recueil prise comme sujet (ce ne sont pas des annales) ----------
+S = []
+def s(start, th, words, yes, no):
+    q = [x for x in Q if x['type'] == 'amorce' and x['text'].startswith(start)]
+    assert len(q) == 1 and q[0]['status'] != 'verif', start
+    assert all(t in THEMES for t in th.split())
+    S.append(dict(id='s-' + q[0]['id'], text=q[0]['text'], author=q[0]['author'], work=q[0]['work'], themes=th.split(), words=words.split(), yes=yes, no=no))
+s('Le génie est le talent', 'insp trav', 'génie talent don naturel règles art', 'Le génie ne suit pas des règles : il les invente, et ce pouvoir lui vient de la nature.', 'Si la règle vient d’un don, que reste-t-il du travail ? Et un don de la nature est-il la même chose qu’une possession par un dieu ?')
+s('Le génie n’est que', 'insp trav sinc', 'génie enfance retrouvée volonté', 'Créer, c’est voir comme pour la première fois, mais en le décidant.', 'La volonté suffit-elle à retrouver ce regard ? L’inspiration peut au contraire échapper à celui qui crée.')
+s('Le Poète se fait voyant', 'insp folie trav', 'poète voyant long raisonné dérèglement sens', 'La vision s’obtient par un effort méthodique, qui bouleverse celui qui crée.', '« Raisonné » et « dérèglement » s’opposent : la méthode maîtrise-t-elle vraiment ce qu’elle déclenche ?')
+s('Il faut encore porter', 'folie insp', 'chaos étoile monde désordre', 'Le désordre intérieur est la condition d’une œuvre éclatante.', 'Le chaos peut aussi empêcher l’œuvre de naître. Un esprit en paix crée-t-il moins ?')
+s('Le génie est fait', 'trav insp', 'génie inspiration transpiration travail', 'Le travail compte bien plus que l’idée première.', 'Le travail peut s’acharner sans aboutir. Et le un pour cent restant est-il remplaçable ?')
+s('Hâtez-vous lentement', 'trav insp', 'lentement courage métier ouvrage travail', 'L’œuvre naît de la patience et de la reprise.', 'Reprendre sans fin peut détruire l’œuvre. Et si elle est dictée par un dieu, qu’y a-t-il à corriger ?')
+s('Un ouvrage n’est jamais', 'trav folie', 'ouvrage achevé abandonné finir', 'Aucune œuvre n’est parfaite : on s’arrête sans avoir fini.', 'Abandonner est-ce choisir ou échouer ? Certaines œuvres semblent pourtant complètes.')
+s('Le beau est toujours', 'orig publ', 'beau beauté toujours bizarre', 'La beauté surprend : elle s’écarte de ce que l’on attend.', 'Le « toujours » se discute : l’étrange n’est pas forcément beau, et le public peut rejeter les deux.')
+s('Aucun artiste n’a', 'orig trav', 'artiste seul signification complète', 'Une œuvre prend son sens au milieu de celles qui l’ont précédée.', 'Que devient la rupture ? Et comment créer quand on n’a pas de prédécesseurs, ou qu’on en a été privé ?')
+s('L’art ne reproduit pas', 'imit sens', 'art reproduit visible rend voir', 'L’art ne copie pas les apparences, il fait voir ce qu’on ne voyait pas.', 'L’imitation peut au contraire éloigner du vrai et tromper le regard.')
+s('La poésie est quelque chose', 'imit sens', 'poésie philosophique élevé histoire vérité', 'La fiction atteint une vérité plus générale que le récit des faits.', 'Une fiction peut aussi séduire sans rien connaître de ce dont elle parle.')
+s('Une œuvre d’art est un coin', 'sinc imit', 'œuvre coin création vu tempérament', 'L’œuvre part du réel, mais passe par une personnalité.', 'Le tempérament enrichit-il le réel ou le déforme-t-il ? Et l’artiste inspiré a-t-il encore un tempérament à lui ?')
+s('L’écrivain est en situation', 'cond sens', 'écrivain situation époque', 'Nul ne crée hors de son temps ni de ses conditions de vie.', 'Être situé, est-ce être déterminé ? L’esprit peut revendiquer sa liberté malgré les contraintes.')
+s('Créer, c’est vivre', 'soi sens folie', 'créer création vivre vie deux', 'Créer donne une seconde vie, plus intense.', 'Pour certains artistes, l’œuvre prend la place de la vie au lieu de la doubler.')
+out = dict(version='2026-12-22', themes=THEMES, quotes=Q, subjects=S)
+pathlib.Path(__file__).parent.parent.joinpath('www/data/citations.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
+from collections import Counter
+print(len(Q), Counter((q['type'], q['status']) for q in Q), Counter(q['author'] for q in Q if q['type'] == 'oeuvre'))

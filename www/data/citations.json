@@ -1,0 +1,1916 @@
+{
+ "version": "2026-12-22",
+ "themes": {
+  "insp": "Inspiration, don et génie",
+  "trav": "Travail, métier et règles",
+  "imit": "Imitation et vérité",
+  "orig": "Originalité et rupture",
+  "sinc": "Sincérité et vision personnelle",
+  "cond": "Conditions matérielles et sociales",
+  "publ": "Public et jugement",
+  "folie": "Échec, folie et souffrance",
+  "sens": "Pouvoirs et buts de l’art",
+  "soi": "Création de soi et liberté"
+ },
+ "quotes": [
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "p. 66",
+   "themes": [
+    "insp",
+    "trav"
+   ],
+   "idea": "Le rhapsode n’a aucune compétence véritable.",
+   "text": "Tu es impuissant à parler d’Homère en vertu d’un art ou d’une science.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-tu-es-impuissant-a-parler-dhomere-en"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "p. 71",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le talent d’Ion vient d’ailleurs que de lui.",
+   "text": "C’est une puissance divine qui te met en mouvement.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-cest-une-puissance-divine-qui-te-met"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "p. 72",
+   "themes": [
+    "insp"
+   ],
+   "idea": "La Muse est la source de l’inspiration.",
+   "text": "La Muse, à elle seule, transforme les hommes en inspirés du dieu.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "Le cours écrit « inspirés de dieu » : à relire dans ton édition, p. 72.",
+   "id": "platon-la-muse-a-elle-seule-transforme-les"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "534c, p. 76",
+   "themes": [
+    "insp",
+    "trav"
+   ],
+   "idea": "La poésie n’est pas un savoir-faire.",
+   "text": "Ce n’est pas grâce à un art que les poètes profèrent leurs poèmes, mais grâce à une puissance divine.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-ce-nest-pas-grace-a-un-art"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "534d, p. 76",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le vrai locuteur du poème est le dieu.",
+   "text": "C’est le dieu lui-même qui parle et qui, par l’intermédiaire de ces hommes, nous fait entendre sa voix.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-cest-le-dieu-lui-meme-qui-parle"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "534e, p. 77",
+   "themes": [
+    "insp",
+    "orig"
+   ],
+   "idea": "Les beaux poèmes ne viennent pas des hommes.",
+   "text": "Ces beaux poèmes ne sont pas œuvres humaines […] mais […] ils sont œuvres divines et viennent des dieux.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-ces-beaux-poemes-ne-sont-pas-oeuvres"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "534e, p. 77",
+   "themes": [
+    "insp",
+    "orig"
+   ],
+   "idea": "Le poète n’est qu’un intermédiaire possédé.",
+   "text": "Les poètes ne sont rien que les interprètes des dieux, et chacun d’eux est possédé par le dieu qui s’empare de lui.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-les-poetes-ne-sont-rien-que-les"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "p. 95",
+   "themes": [
+    "trav"
+   ],
+   "idea": "Toute compétence porte sur un objet propre.",
+   "text": "Ces deux arts étant différents, ils connaîtront des choses différentes.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-ces-deux-arts-etant-differents-ils-connaitront"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "p. 81",
+   "themes": [
+    "publ",
+    "insp"
+   ],
+   "idea": "L’inspiration se transmet jusqu’au public, comme par un aimant.",
+   "text": "Le spectateur dont tu parles est le dernier de ces anneaux dont je disais qu’ils tirent leur puissance de la pierre d’Héraclée.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-le-spectateur-dont-tu-parles-est-le"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "Ion",
+   "ref": "534b",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le poète est inspiré et non savant.",
+   "text": "Le poète est une chose légère, ailée et sacrée.",
+   "status": "verif",
+   "who": "Socrate",
+   "note": "Ta fiche ne donne pas la traduction au programme (Monique Canto). Recopie la phrase de ton édition, en 534b, avant de l’apprendre.",
+   "id": "platon-le-poete-est-une-chose-legere-ailee"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "595c, p. 174",
+   "themes": [
+    "imit",
+    "publ"
+   ],
+   "idea": "La vérité passe avant l’admiration pour Homère.",
+   "text": "Le respect pour un homme ne doit pas passer avant le respect pour la vérité.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-le-respect-pour-un-homme-ne-doit"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "598b, p. 182",
+   "themes": [
+    "imit"
+   ],
+   "idea": "L’imitation est loin de la vérité.",
+   "text": "L’art de l’imitation est donc bien éloigné du vrai, et c’est apparemment pour cette raison qu’il peut façonner toutes choses.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-lart-de-limitation-est-donc-bien-eloigne"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "598b, p. 182",
+   "themes": [
+    "imit"
+   ],
+   "idea": "L’imitation ne saisit qu’un fragment d’apparence.",
+   "text": "Pour chacune, en effet, il n’atteint qu’une petite partie, et cette partie n’est elle-même qu’un simulacre.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-pour-chacune-en-effet-il-natteint-quune"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "598b, p. 182",
+   "themes": [
+    "imit"
+   ],
+   "idea": "Question clé : que copie le peintre ?",
+   "text": "La peinture est-elle une imitation de l’apparence ou de la vérité ?",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-la-peinture-est-elle-une-imitation-de"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "p. 182",
+   "themes": [
+    "imit",
+    "publ"
+   ],
+   "idea": "Le bon peintre trompe les naïfs.",
+   "text": "S’il est bon peintre, il trompera les enfants et les gens qui n’ont pas toutes leurs facultés.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-sil-est-bon-peintre-il-trompera-les"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "597d, p. 179",
+   "themes": [
+    "imit"
+   ],
+   "idea": "Seul le dieu crée le lit véritable.",
+   "text": "Il a produit ce lit qui est par nature unique.",
+   "status": "cours",
+   "who": "Socrate, à propos du dieu",
+   "note": "",
+   "id": "platon-il-a-produit-ce-lit-qui-est"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "p. 189",
+   "themes": [
+    "trav",
+    "imit"
+   ],
+   "idea": "Le poète ne connaît pas ce qu’il représente.",
+   "text": "L’expert en poésie, à l’aide de mots et de phrases, émaillera chaque art des couleurs qui lui conviennent, sans connaître rien d’autre que l’art d’imiter.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-lexpert-en-poesie-a-laide-de-mots"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "p. 205",
+   "themes": [
+    "sens",
+    "cond"
+   ],
+   "idea": "La cité n’admet qu’une poésie utile à la vertu.",
+   "text": "Les hymnes aux dieux et les éloges des gens vertueux seront la seule poésie que nous admettrons dans notre cité.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-les-hymnes-aux-dieux-et-les-eloges"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Platon",
+   "work": "La République, livre X",
+   "ref": "p. 206",
+   "themes": [
+    "sens"
+   ],
+   "idea": "La poésie peut revenir si elle se justifie.",
+   "text": "Il serait donc juste qu’elle revienne à cette condition, quand elle aura réussi à produire sa justification.",
+   "status": "cours",
+   "who": "Socrate",
+   "note": "",
+   "id": "platon-il-serait-donc-juste-quelle-revienne-a"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 93-94",
+   "themes": [
+    "sinc",
+    "orig"
+   ],
+   "idea": "L’art vient de l’artiste lui-même, pas des modèles.",
+   "text": "Est-ce que, en art, il y avait autre chose que de donner ce qu’on avait dans le ventre ?",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-est-ce-que-en-art-il-y"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 94",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Une œuvre modeste mais neuve suffit à bouleverser l’art.",
+   "text": "Le jour venait où une seule carotte originale serait grosse d’une révolution.",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-le-jour-venait-ou-une-seule-carotte"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 96",
+   "themes": [
+    "orig"
+   ],
+   "idea": "La peinture romantique a fait son temps.",
+   "text": "Le grand décor romantique de Delacroix craque et s’effondre.",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-le-grand-decor-romantique-de-delacroix-craque"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 97",
+   "themes": [
+    "orig",
+    "imit"
+   ],
+   "idea": "Le manifeste du plein air.",
+   "text": "Il faut peut-être le soleil, il faut le plein air, une peinture claire et jeune, les choses et les êtres tels qu’ils se comportent dans de la vraie lumière.",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-il-faut-peut-etre-le-soleil-il"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 97",
+   "themes": [
+    "imit",
+    "sinc"
+   ],
+   "idea": "La vérité déborde ce qu’enseignent les maîtres.",
+   "text": "Leurs idées m’exaspèrent, il me semble que la vérité est plus large.",
+   "status": "src",
+   "who": "Sandoz",
+   "note": "",
+   "id": "zola-leurs-idees-mexasperent-il-me-semble-que"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2",
+   "themes": [
+    "sens",
+    "folie"
+   ],
+   "idea": "L’ambition démesurée de l’artiste.",
+   "text": "Ah ! tout voir et tout peindre !",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-ah-tout-voir-et-tout-peindre"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 2, p. 102",
+   "themes": [
+    "trav",
+    "orig"
+   ],
+   "idea": "L’École rend conformiste.",
+   "text": "Ah ! ils te crétinisent raide à l’École, tu n’étais pas si bête !",
+   "status": "src",
+   "who": "Claude à Dubuche",
+   "note": "",
+   "id": "zola-ah-ils-te-cretinisent-raide-a-lecole"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 109",
+   "themes": [
+    "folie"
+   ],
+   "idea": "Le peintre ne maîtrise plus sa main.",
+   "text": "Ses mains cessaient-elles d’être à lui, puisqu’elles refusaient de lui obéir ?",
+   "status": "src",
+   "who": "Claude (récit)",
+   "note": "",
+   "id": "zola-ses-mains-cessaient-elles-detre-a-lui"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 149",
+   "themes": [
+    "trav",
+    "imit"
+   ],
+   "idea": "L’académisme corrige la nature.",
+   "text": "Si elle les a comme ça, elle a tort.",
+   "status": "src",
+   "who": "Mazel, rapporté par Fagerolles",
+   "note": "",
+   "id": "zola-si-elle-les-a-comme-ca-elle"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 150",
+   "themes": [
+    "trav",
+    "sinc"
+   ],
+   "idea": "Il faut un métier, mais pas la vision d’un autre.",
+   "text": "On doit apprendre son métier. Seulement, ce n’est guère bon de l’apprendre sous la férule de professeurs qui vous entrent de force dans la caboche leur vision à eux.",
+   "status": "src",
+   "who": "Claude",
+   "note": "",
+   "id": "zola-on-doit-apprendre-son-metier-seulement-ce"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 199",
+   "themes": [
+    "sens",
+    "publ"
+   ],
+   "idea": "Un chef-d’œuvre vaut plus que la vie.",
+   "text": "Je donnerais dix ans de ma vie, pour avoir peint votre grande coquine de femme.",
+   "status": "src",
+   "who": "Bongrand à Claude",
+   "note": "",
+   "id": "zola-je-donnerais-dix-ans-de-ma-vie"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 5, p. 206",
+   "themes": [
+    "orig",
+    "sinc"
+   ],
+   "idea": "La fausse originalité côtoie la maladresse.",
+   "text": "Les simples niais restés dans le tas avec les fanfarons de l’originalité.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-les-simples-niais-restes-dans-le-tas"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 5, p. 212",
+   "themes": [
+    "publ"
+   ],
+   "idea": "La foule se moque de ce qui est neuf.",
+   "text": "La somme d’âneries, de réflexions saugrenues, de ricanements stupides et mauvais, que la vue d’une œuvre originale peut tirer à l’imbécillité bourgeoise.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-la-somme-daneries-de-reflexions-saugrenues-de"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 221",
+   "themes": [
+    "publ"
+   ],
+   "idea": "Le goût du public s’éduque.",
+   "text": "Le public rit, il faut faire l’éducation du public.",
+   "status": "src",
+   "who": "Claude",
+   "note": "Ton cours écrit « quand le public rit ». Le texte de Wikisource n’a pas « quand » : regarde ton édition, p. 221.",
+   "id": "zola-le-public-rit-il-faut-faire-leducation"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 6, p. 249",
+   "themes": [
+    "publ",
+    "imit"
+   ],
+   "idea": "L’habitude empêche de voir.",
+   "text": "Elle ne se rendait pas, condamnait la réalité : il ne pouvait y avoir des arbres bleus dans la nature.",
+   "status": "src",
+   "who": "Christine (récit)",
+   "note": "",
+   "id": "zola-elle-ne-se-rendait-pas-condamnait-la"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 257",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "idea": "Le programme naturaliste.",
+   "text": "Étudier l’homme tel qu’il est, non plus leur pantin métaphysique, mais l’homme physiologique, déterminé par le milieu, agissant sous le jeu de tous ses organes.",
+   "status": "src",
+   "who": "Sandoz",
+   "note": "",
+   "id": "zola-etudier-lhomme-tel-quil-est-non-plus"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 288",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Le succès de Fagerolles est un pillage.",
+   "text": "En voilà un qui vous pille !",
+   "status": "src",
+   "who": "Bongrand",
+   "note": "Ton cours écrit « qui nous pille ». Le texte de Wikisource porte « qui vous pille » : regarde ton édition, p. 288.",
+   "id": "zola-en-voila-un-qui-vous-pille"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 320",
+   "themes": [
+    "folie",
+    "insp"
+   ],
+   "idea": "Le génie dépossède l’artiste de lui-même.",
+   "text": "Étaient-ce donc ses yeux, étaient-ce ses mains qui cessaient de lui appartenir ?",
+   "status": "src",
+   "who": "Claude (récit)",
+   "note": "La phrase continue après « appartenir » : écris […] à la fin dans ta copie.",
+   "id": "zola-etaient-ce-donc-ses-yeux-etaient-ce"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 9, p. 357",
+   "themes": [
+    "folie",
+    "trav"
+   ],
+   "idea": "Claude sait commencer, pas achever.",
+   "text": "C’était sa continuelle histoire, il se dépensait d’un coup, en un élan magnifique ; puis, il n’arrivait pas à faire sortir le reste, il ne savait pas finir.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-cetait-sa-continuelle-histoire-il-se-depensait"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "p. 375",
+   "themes": [
+    "trav"
+   ],
+   "idea": "La croyance aux secrets d’atelier.",
+   "text": "Claude en arrivait à une sorte de superstition, à une croyance dévote aux procédés.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-claude-en-arrivait-a-une-sorte-de"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 9, p. 376",
+   "themes": [
+    "trav",
+    "sinc"
+   ],
+   "idea": "La théorie envahit la peinture.",
+   "text": "La science entrait dans la peinture, une méthode était créée pour l’observation logique.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-la-science-entrait-dans-la-peinture-une"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 9, p. 377",
+   "themes": [
+    "sinc",
+    "orig",
+    "folie"
+   ],
+   "idea": "Quand l’originalité devient système.",
+   "text": "Son originalité de notation, si claire, si vibrante de soleil, tournait à la gageure, à un renversement de toutes les habitudes de l’œil.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-son-originalite-de-notation-si-claire-si"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 9, p. 377",
+   "themes": [
+    "folie"
+   ],
+   "idea": "La recherche mène au bord du gouffre.",
+   "text": "La folie semblait au bout.",
+   "status": "src",
+   "who": "le narrateur",
+   "note": "",
+   "id": "zola-la-folie-semblait-au-bout"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 12, p. 522",
+   "themes": [
+    "trav",
+    "orig"
+   ],
+   "idea": "Le génie déforme ce qu’il a appris.",
+   "text": "Jamais ils ne comprendront que ce qu’on apporte, lorsqu’on a la gloire d’apporter quelque chose, déforme ce qu’on apprend.",
+   "status": "src",
+   "who": "Sandoz",
+   "note": "Il manquait un « que » dans ton cours.",
+   "id": "zola-jamais-ils-ne-comprendront-que-ce-quon"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 12, p. 522",
+   "themes": [
+    "trav",
+    "orig"
+   ],
+   "idea": "Le bon élève n’ose rien.",
+   "text": "Ah ! les niais, les bons élèves au sang pauvre, incapables d’une incorrection !",
+   "status": "src",
+   "who": "Sandoz",
+   "note": "",
+   "id": "zola-ah-les-niais-les-bons-eleves-au"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Émile Zola",
+   "work": "L’Œuvre",
+   "ref": "chap. 12, p. 524",
+   "themes": [
+    "folie",
+    "insp"
+   ],
+   "idea": "Le génie est une anomalie du corps.",
+   "text": "Ravagé par cette lésion trop forte du génie, trois grammes en moins ou trois grammes en plus.",
+   "status": "src",
+   "who": "Sandoz, à propos de Claude",
+   "note": "",
+   "id": "zola-ravage-par-cette-lesion-trop-forte-du"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 26",
+   "themes": [
+    "cond"
+   ],
+   "idea": "La thèse du livre.",
+   "text": "Une femme doit avoir de l’argent et un lieu à elle si elle veut écrire de la fiction.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-une-femme-doit-avoir-de-largent-et"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 160",
+   "themes": [
+    "cond"
+   ],
+   "idea": "La thèse matérialiste, chiffrée.",
+   "text": "Il est nécessaire d’avoir cinq cents livres de rente par an et un lieu dont la porte ferme à clef si l’on veut écrire de la fiction ou de la poésie.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-il-est-necessaire-davoir-cinq-cents-livres"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 27",
+   "themes": [
+    "imit"
+   ],
+   "idea": "La fiction dit plus vrai que l’exposé.",
+   "text": "La fiction est ici susceptible de contenir plus de vérité que les faits.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-la-fiction-est-ici-susceptible-de-contenir"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 28",
+   "themes": [
+    "insp"
+   ],
+   "idea": "L’idée naissante semble dérisoire.",
+   "text": "Hélas, posée sur l’herbe, ma petite pensée paraissait bien insignifiante ; le genre de poisson qu’un bon pêcheur remet à l’eau.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-helas-posee-sur-lherbe-ma-petite-pensee"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 84",
+   "themes": [
+    "cond",
+    "trav"
+   ],
+   "idea": "Judith Shakespeare est privée d’instruction.",
+   "text": "Mais elle ne fut pas envoyée à l’école. Elle n’eut pas l’occasion d’apprendre la grammaire et la logique, ne parlons pas de lire Horace et Virgile.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-mais-elle-ne-fut-pas-envoyee-a"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 97",
+   "themes": [
+    "insp"
+   ],
+   "idea": "L’esprit créateur est incandescent.",
+   "text": "L’esprit de l’artiste, afin d’accomplir jusqu’au bout le prodigieux effort de libérer de façon pleine et entière le travail qui est en lui, doit être incandescent.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-lesprit-de-lartiste-afin-daccomplir-jusquau-bout"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 97",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le génie reste un mystère.",
+   "text": "Nous ne savons rien sur l’état d’esprit de Shakespeare.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-nous-ne-savons-rien-sur-letat-desprit"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 93",
+   "themes": [
+    "publ",
+    "cond"
+   ],
+   "idea": "Le préjugé pèse sur les créatrices.",
+   "text": "Il y avait un énorme corpus d’opinion masculine appuyant l’idée qu’on ne pouvait rien attendre intellectuellement d’une femme.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-il-y-avait-un-enorme-corpus-dopinion"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 117",
+   "themes": [
+    "publ",
+    "sinc"
+   ],
+   "idea": "Le lecteur sent si l’œuvre est vraie.",
+   "text": "La Nature semble, très bizarrement, nous avoir pourvues d’une lumière interne par laquelle juger si le romancier est intègre ou non.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-la-nature-semble-tres-bizarrement-nous-avoir"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 117",
+   "themes": [
+    "insp",
+    "sens"
+   ],
+   "idea": "Le génie révèle ce qui était en nous.",
+   "text": "Un schéma qui ne demande qu’à être porté au feu du génie pour devenir visible.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-un-schema-qui-ne-demande-qua-etre"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 117",
+   "themes": [
+    "sens",
+    "publ"
+   ],
+   "idea": "Lire un chef-d’œuvre, c’est se reconnaître.",
+   "text": "Mais c’est ce que j’ai toujours senti et connu et désiré !",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-mais-cest-ce-que-jai-toujours-senti"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 119",
+   "themes": [
+    "sinc",
+    "cond"
+   ],
+   "idea": "Céder au jugement d’autrui abîme l’œuvre.",
+   "text": "L’autrice a altéré ses valeurs par soumission à l’opinion des autres.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-lautrice-a-altere-ses-valeurs-par-soumission"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 120",
+   "themes": [
+    "sinc",
+    "cond"
+   ],
+   "idea": "Austen et Emily Brontë écrivent à leur manière.",
+   "text": "Elles écrivaient comme écrivent les femmes, pas comme les hommes écrivent.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-elles-ecrivaient-comme-ecrivent-les-femmes-pas"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 122",
+   "themes": [
+    "soi",
+    "cond"
+   ],
+   "idea": "L’esprit créateur est libre.",
+   "text": "Il n’y a ni porte, ni serrure, ni verrou que vous puissiez mettre sur la liberté de mon esprit.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-il-ny-a-ni-porte-ni-serrure"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 123",
+   "themes": [
+    "orig",
+    "trav"
+   ],
+   "idea": "Austen invente sa propre phrase.",
+   "text": "Jane Austen a regardé l’arme et en a ri, et elle a conçu une phrase parfaitement naturelle et harmonieuse, adaptée à son propre usage.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-jane-austen-a-regarde-larme-et-en"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 124",
+   "themes": [
+    "orig",
+    "cond"
+   ],
+   "idea": "Le roman, genre neuf, s’offre aux femmes.",
+   "text": "Le roman seul était assez jeune pour être malléable entre ses mains.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-le-roman-seul-etait-assez-jeune-pour"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 128",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Rompre n’a de valeur que pour créer.",
+   "text": "Elle a entièrement le droit de faire les deux si elle le fait non par intérêt pour la casse, mais par intérêt pour la création.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-elle-a-entierement-le-droit-de-faire"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 152",
+   "themes": [
+    "insp"
+   ],
+   "idea": "L’esprit androgyne est l’esprit créateur.",
+   "text": "Naturellement créatif, incandescent et uni.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-naturellement-creatif-incandescent-et-uni"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 162",
+   "themes": [
+    "sinc"
+   ],
+   "idea": "Écrire selon son désir suffit.",
+   "text": "Tant que vous écrivez ce que vous avez envie d’écrire, c’est tout ce qui compte.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-tant-que-vous-ecrivez-ce-que-vous"
+  },
+  {
+   "type": "oeuvre",
+   "author": "Virginia Woolf",
+   "work": "Un lieu à soi",
+   "ref": "p. 162",
+   "themes": [
+    "sinc"
+   ],
+   "idea": "Trahir sa vision est la pire faute.",
+   "text": "Sacrifier un cheveu de votre vision, une nuance de sa couleur, en déférence à quelque maître […], voilà la tricherie la plus abjecte.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "woolf-sacrifier-un-cheveu-de-votre-vision-une"
+  },
+  {
+   "type": "amorce",
+   "author": "Emmanuel Kant",
+   "work": "Critique de la faculté de juger, § 46",
+   "ref": "",
+   "themes": [
+    "insp",
+    "trav"
+   ],
+   "idea": "Le génie est un don qui crée la règle.",
+   "text": "Le génie est le talent (don naturel) qui donne à l’art ses règles.",
+   "status": "cours",
+   "who": "",
+   "note": "Traduction de ton polycopié. Ta fiche en donnait une autre : apprends-en une seule.",
+   "id": "kant-le-genie-est-le-talent-don-naturel"
+  },
+  {
+   "type": "amorce",
+   "author": "Emmanuel Kant",
+   "work": "Critique de la faculté de juger, § 46",
+   "ref": "",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le génie ne sait pas expliquer ce qu’il fait.",
+   "text": "Le génie est donc incapable de décrire lui-même ou d’indiquer scientifiquement comment il donne naissance à son produit.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "kant-le-genie-est-donc-incapable-de-decrire"
+  },
+  {
+   "type": "amorce",
+   "author": "Emmanuel Kant",
+   "work": "Critique de la faculté de juger, § 47",
+   "ref": "",
+   "themes": [
+    "insp",
+    "trav"
+   ],
+   "idea": "Le génie ne s’enseigne pas.",
+   "text": "Il ne le sait pas lui-même, et dès lors ne peut non plus l’enseigner à personne.",
+   "status": "cours",
+   "who": "",
+   "note": "",
+   "id": "kant-il-ne-le-sait-pas-lui-meme"
+  },
+  {
+   "type": "amorce",
+   "author": "Victor Hugo",
+   "work": "Les Contemplations, « Réponse à un acte d’accusation »",
+   "ref": "",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Créer, c’est faire la révolution dans la langue.",
+   "text": "Je fis souffler un vent révolutionnaire. Je mis un bonnet rouge au vieux dictionnaire.",
+   "status": "src",
+   "who": "",
+   "note": "Il manquait « vieux » dans ton cours : sans lui, l’alexandrin n’a que onze syllabes.",
+   "id": "hugo-je-fis-souffler-un-vent-revolutionnaire-je"
+  },
+  {
+   "type": "amorce",
+   "author": "La Bible",
+   "work": "Genèse, I, 1",
+   "ref": "",
+   "themes": [
+    "insp"
+   ],
+   "idea": "La création au sens propre n’appartient qu’à Dieu.",
+   "text": "Au commencement, Dieu créa le ciel et la terre.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "bible-au-commencement-dieu-crea-le-ciel-et"
+  },
+  {
+   "type": "amorce",
+   "author": "Charles Baudelaire",
+   "work": "Le Peintre de la vie moderne",
+   "ref": "",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Le génie garde un regard d’enfant.",
+   "text": "Le génie n’est que l’enfance retrouvée à volonté.",
+   "status": "src",
+   "who": "",
+   "note": "Ta fiche indiquait Les Paradis artificiels : la phrase est dans Le Peintre de la vie moderne, III.",
+   "id": "baudelaire-le-genie-nest-que-lenfance-retrouvee-a"
+  },
+  {
+   "type": "amorce",
+   "author": "Charles Baudelaire",
+   "work": "Curiosités esthétiques (Exposition universelle, 1855)",
+   "ref": "",
+   "themes": [
+    "orig",
+    "publ"
+   ],
+   "idea": "La beauté déroute.",
+   "text": "Le beau est toujours bizarre.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "baudelaire-le-beau-est-toujours-bizarre"
+  },
+  {
+   "type": "amorce",
+   "author": "Arthur Rimbaud",
+   "work": "Lettre à Paul Demeny, 15 mai 1871",
+   "ref": "",
+   "themes": [
+    "soi",
+    "insp"
+   ],
+   "idea": "Le créateur devient autre que lui-même.",
+   "text": "Je est un autre.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "rimbaud-je-est-un-autre"
+  },
+  {
+   "type": "amorce",
+   "author": "Arthur Rimbaud",
+   "work": "Lettre à Paul Demeny, 15 mai 1871",
+   "ref": "",
+   "themes": [
+    "insp",
+    "folie"
+   ],
+   "idea": "Le poète force son regard pour voir l’inconnu.",
+   "text": "Le Poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "rimbaud-le-poete-se-fait-voyant-par-un"
+  },
+  {
+   "type": "amorce",
+   "author": "Aristote",
+   "work": "Poétique, chap. 9",
+   "ref": "",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "idea": "La fiction atteint le général, l’histoire le particulier.",
+   "text": "La poésie est quelque chose de plus philosophique et de plus élevé que l’histoire.",
+   "status": "src",
+   "who": "",
+   "note": "Traduction Ruelle.",
+   "id": "aristote-la-poesie-est-quelque-chose-de-plus"
+  },
+  {
+   "type": "amorce",
+   "author": "Paul Klee",
+   "work": "Théorie de l’art moderne",
+   "ref": "",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "idea": "L’art révèle au lieu de copier.",
+   "text": "L’art ne reproduit pas le visible ; il rend visible.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "klee-lart-ne-reproduit-pas-le-visible-il"
+  },
+  {
+   "type": "amorce",
+   "author": "Isaac Newton",
+   "work": "Lettre à Robert Hooke",
+   "ref": "",
+   "themes": [
+    "trav",
+    "orig"
+   ],
+   "idea": "On crée à partir de ses prédécesseurs.",
+   "text": "Si j’ai vu plus loin, c’est en me tenant sur les épaules de géants.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "newton-si-jai-vu-plus-loin-cest-en"
+  },
+  {
+   "type": "amorce",
+   "author": "Montaigne",
+   "work": "Essais, III, 13",
+   "ref": "",
+   "themes": [
+    "orig",
+    "imit"
+   ],
+   "idea": "Toute pensée commente d’autres pensées.",
+   "text": "Nous ne faisons que nous entregloser.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "montaigne-nous-ne-faisons-que-nous-entregloser"
+  },
+  {
+   "type": "amorce",
+   "author": "T. S. Eliot",
+   "work": "La Tradition et le Talent individuel",
+   "ref": "",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Une œuvre n’a de sens qu’au milieu des autres.",
+   "text": "Aucun artiste n’a, seul, sa signification complète.",
+   "status": "src",
+   "who": "",
+   "note": "Traduction abrégée de « No poet, no artist of any art, has his complete meaning alone ».",
+   "id": "eliot-aucun-artiste-na-seul-sa-signification-complete"
+  },
+  {
+   "type": "amorce",
+   "author": "Antoine Lavoisier",
+   "work": "Traité élémentaire de chimie (1789)",
+   "ref": "",
+   "themes": [
+    "imit",
+    "orig"
+   ],
+   "idea": "Créer, c’est transformer.",
+   "text": "Rien ne se crée, ni dans les opérations de l’art, ni dans celles de la nature.",
+   "status": "src",
+   "who": "",
+   "note": "« Rien ne se perd, rien ne se crée, tout se transforme » est un résumé postérieur. Voici sa vraie phrase, et elle parle d’art.",
+   "id": "lavoisier-rien-ne-se-cree-ni-dans-les"
+  },
+  {
+   "type": "amorce",
+   "author": "Paul Valéry",
+   "work": "Au sujet du Cimetière marin (1933)",
+   "ref": "",
+   "themes": [
+    "trav",
+    "folie"
+   ],
+   "idea": "On n’achève pas une œuvre, on la quitte.",
+   "text": "Un ouvrage n’est jamais achevé […] mais abandonné.",
+   "status": "src",
+   "who": "",
+   "note": "Ta fiche indiquait Tel quel et « une œuvre » : la source est l’article de 1933.",
+   "id": "valery-un-ouvrage-nest-jamais-acheve-mais-abandonne"
+  },
+  {
+   "type": "amorce",
+   "author": "Nicolas Boileau",
+   "work": "L’Art poétique, chant I",
+   "ref": "",
+   "themes": [
+    "trav"
+   ],
+   "idea": "Le travail patient fait l’œuvre.",
+   "text": "Hâtez-vous lentement ; et, sans perdre courage, / Vingt fois sur le métier remettez votre ouvrage.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "boileau-hatez-vous-lentement-et-sans-perdre-courage"
+  },
+  {
+   "type": "amorce",
+   "author": "Émile Zola",
+   "work": "Mes haines (1866)",
+   "ref": "",
+   "themes": [
+    "sinc",
+    "imit"
+   ],
+   "idea": "L’art est le réel filtré par une personnalité.",
+   "text": "Une œuvre d’art est un coin de la création vu à travers un tempérament.",
+   "status": "src",
+   "who": "",
+   "note": "Ta fiche écrivait « L’art est un coin… ». Hors programme malgré l’auteur : à garder pour l’amorce.",
+   "id": "zola-une-oeuvre-dart-est-un-coin-de"
+  },
+  {
+   "type": "amorce",
+   "author": "Thomas Edison",
+   "work": "Propos rapporté",
+   "ref": "",
+   "themes": [
+    "trav",
+    "insp"
+   ],
+   "idea": "Le travail compte plus que l’idée.",
+   "text": "Le génie est fait d’un pour cent d’inspiration et de quatre-vingt-dix-neuf pour cent de transpiration.",
+   "status": "src",
+   "who": "",
+   "note": "Propos rapporté : écris « selon une formule attribuée à Edison ».",
+   "id": "edison-le-genie-est-fait-dun-pour-cent"
+  },
+  {
+   "type": "amorce",
+   "author": "Friedrich Nietzsche",
+   "work": "Ainsi parlait Zarathoustra, Prologue, 5",
+   "ref": "",
+   "themes": [
+    "folie",
+    "insp"
+   ],
+   "idea": "Le désordre intérieur est fécond.",
+   "text": "Il faut encore porter en soi un chaos, pour pouvoir mettre au monde une étoile dansante.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "nietzsche-il-faut-encore-porter-en-soi-un"
+  },
+  {
+   "type": "amorce",
+   "author": "Jean-Jacques Rousseau",
+   "work": "Les Confessions, livre I",
+   "ref": "",
+   "themes": [
+    "soi",
+    "sinc"
+   ],
+   "idea": "L’œuvre dévoile son auteur.",
+   "text": "Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "rousseau-je-veux-montrer-a-mes-semblables-un"
+  },
+  {
+   "type": "amorce",
+   "author": "Marcel Proust",
+   "work": "Le Temps retrouvé",
+   "ref": "",
+   "themes": [
+    "soi",
+    "sens"
+   ],
+   "idea": "L’œuvre éclaire la vie vécue.",
+   "text": "La vraie vie, la vie enfin découverte et éclaircie, la seule vie, par conséquent, réellement vécue, c’est la littérature.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "proust-la-vraie-vie-la-vie-enfin-decouverte"
+  },
+  {
+   "type": "amorce",
+   "author": "Albert Camus",
+   "work": "Le Mythe de Sisyphe",
+   "ref": "",
+   "themes": [
+    "soi",
+    "sens"
+   ],
+   "idea": "L’œuvre redouble l’expérience.",
+   "text": "Créer, c’est vivre deux fois.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "camus-creer-cest-vivre-deux-fois"
+  },
+  {
+   "type": "amorce",
+   "author": "Fiodor Dostoïevski",
+   "work": "L’Idiot",
+   "ref": "",
+   "themes": [
+    "sens"
+   ],
+   "idea": "La beauté a un pouvoir de salut.",
+   "text": "La beauté sauvera le monde.",
+   "status": "src",
+   "who": "",
+   "note": "Propos attribué au prince Mychkine par un autre personnage.",
+   "id": "dostoievski-la-beaute-sauvera-le-monde"
+  },
+  {
+   "type": "amorce",
+   "author": "Jean-Paul Sartre",
+   "work": "Présentation des Temps modernes (1945)",
+   "ref": "",
+   "themes": [
+    "sens",
+    "cond"
+   ],
+   "idea": "L’écrivain est engagé, qu’il le veuille ou non.",
+   "text": "L’écrivain est en situation dans son époque.",
+   "status": "src",
+   "who": "",
+   "note": "Ta fiche indiquait Qu’est-ce que la littérature ? : les deux textes sont réunis dans Situations II.",
+   "id": "sartre-lecrivain-est-en-situation-dans-son-epoque"
+  },
+  {
+   "type": "amorce",
+   "author": "Henri Bergson",
+   "work": "L’Évolution créatrice, chap. IV",
+   "ref": "",
+   "themes": [
+    "soi"
+   ],
+   "idea": "Le temps fait surgir du nouveau.",
+   "text": "Le temps est invention ou il n’est rien du tout.",
+   "status": "src",
+   "who": "",
+   "note": "",
+   "id": "bergson-le-temps-est-invention-ou-il-nest"
+  },
+  {
+   "type": "amorce",
+   "author": "Platon",
+   "work": "Phèdre",
+   "ref": "",
+   "themes": [
+    "insp",
+    "folie"
+   ],
+   "idea": "Il existe une folie divine.",
+   "text": "Il y a une folie qui nous vient des dieux.",
+   "status": "verif",
+   "who": "",
+   "note": "Ressemble à un résumé du passage (244a), pas à une traduction. Recopie une vraie traduction.",
+   "id": "platon-il-y-a-une-folie-qui-nous"
+  },
+  {
+   "type": "amorce",
+   "author": "Sigmund Freud",
+   "work": "Le Créateur littéraire et la fantaisie",
+   "ref": "",
+   "themes": [
+    "insp"
+   ],
+   "idea": "Créer prolonge le jeu.",
+   "text": "Le poète fait comme l’enfant qui joue.",
+   "status": "verif",
+   "who": "",
+   "note": "Je n’ai pas retrouvé la phrase dans une source en ligne ; vérifie la traduction.",
+   "id": "freud-le-poete-fait-comme-lenfant-qui-joue"
+  },
+  {
+   "type": "amorce",
+   "author": "Oscar Wilde",
+   "work": "Le Déclin du mensonge",
+   "ref": "",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "idea": "L’art façonne notre vision du réel.",
+   "text": "La vie imite l’art bien plus que l’art n’imite la vie.",
+   "status": "verif",
+   "who": "",
+   "note": "Idée bien présente chez Wilde, mais traduction non contrôlée.",
+   "id": "wilde-la-vie-imite-lart-bien-plus-que"
+  },
+  {
+   "type": "amorce",
+   "author": "Louis Aragon",
+   "work": "Le Paysan de Paris",
+   "ref": "",
+   "themes": [
+    "imit"
+   ],
+   "idea": "L’extraordinaire surgit dans l’ordinaire.",
+   "text": "Le merveilleux, c’est la contradiction qui apparaît dans le réel.",
+   "status": "verif",
+   "who": "",
+   "note": "Texte de recueils de citations (« c’est la », et non « est la »). À contrôler dans le livre.",
+   "id": "aragon-le-merveilleux-cest-la-contradiction-qui-apparait"
+  },
+  {
+   "type": "amorce",
+   "author": "Pablo Picasso",
+   "work": "Attribution douteuse",
+   "ref": "",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Créer, c’est s’approprier.",
+   "text": "Les bons artistes copient, les grands artistes volent.",
+   "status": "verif",
+   "who": "",
+   "note": "Le site Quote Investigator n’a trouvé aucune preuve que Picasso l’ait dit. À éviter en copie.",
+   "id": "picasso-les-bons-artistes-copient-les-grands-artistes"
+  },
+  {
+   "type": "amorce",
+   "author": "Pablo Picasso",
+   "work": "Attribution non sourcée",
+   "ref": "",
+   "themes": [
+    "orig"
+   ],
+   "idea": "Créer, c’est d’abord détruire.",
+   "text": "Chaque acte de création est d’abord un acte de destruction.",
+   "status": "verif",
+   "who": "",
+   "note": "Je n’ai pas trouvé de source. Formule attestée proche : « In my case a picture is a sum of destructions » (Wikiquote).",
+   "id": "picasso-chaque-acte-de-creation-est-dabord-un"
+  },
+  {
+   "type": "amorce",
+   "author": "Henri Matisse",
+   "work": "Propos rapporté",
+   "ref": "",
+   "themes": [
+    "orig",
+    "sinc"
+   ],
+   "idea": "Créer suppose de l’audace.",
+   "text": "La créativité demande du courage.",
+   "status": "verif",
+   "who": "",
+   "note": "Connu seulement par un recueil anglais de 1998, bien après sa mort.",
+   "id": "matisse-la-creativite-demande-du-courage"
+  },
+  {
+   "type": "amorce",
+   "author": "Gustave Flaubert",
+   "work": "Correspondance",
+   "ref": "",
+   "themes": [
+    "trav"
+   ],
+   "idea": "La prose n’est jamais définitive.",
+   "text": "La prose est comme les cheveux : elle repousse toujours.",
+   "status": "verif",
+   "who": "",
+   "note": "Introuvable dans mes recherches. Le site de la Correspondance (université de Rouen) permet de vérifier.",
+   "id": "flaubert-la-prose-est-comme-les-cheveux-elle"
+  },
+  {
+   "type": "amorce",
+   "author": "Friedrich Nietzsche",
+   "work": "Le Gai Savoir ; Ecce Homo",
+   "ref": "",
+   "themes": [
+    "soi"
+   ],
+   "idea": "Se créer soi-même.",
+   "text": "Deviens ce que tu es.",
+   "status": "verif",
+   "who": "",
+   "note": "Le sous-titre d’Ecce Homo est « Comment on devient ce que l’on est ». L’impératif, repris de Pindare, serait plutôt dans Le Gai Savoir (§ 270) : à contrôler.",
+   "id": "nietzsche-deviens-ce-que-tu-es"
+  },
+  {
+   "type": "amorce",
+   "author": "André Malraux",
+   "work": "Les Voix du silence",
+   "ref": "",
+   "themes": [
+    "sens"
+   ],
+   "idea": "L’œuvre résiste à la mort.",
+   "text": "L’art est un anti-destin.",
+   "status": "verif",
+   "who": "",
+   "note": "Très souvent citée avec cette source, mais je n’ai pas pu la contrôler.",
+   "id": "malraux-lart-est-un-anti-destin"
+  },
+  {
+   "type": "amorce",
+   "author": "Victor Hugo",
+   "work": "Source inconnue",
+   "ref": "",
+   "themes": [
+    "sens"
+   ],
+   "idea": "L’œuvre reflète l’âme.",
+   "text": "L’art, c’est le reflet que renvoie l’âme humaine éblouie de la splendeur du beau.",
+   "status": "verif",
+   "who": "",
+   "note": "Je ne l’ai retrouvée que dans des recueils de citations, pas dans William Shakespeare.",
+   "id": "hugo-lart-cest-le-reflet-que-renvoie-lame"
+  },
+  {
+   "type": "amorce",
+   "author": "George Orwell",
+   "work": "Attribution non sourcée",
+   "ref": "",
+   "themes": [
+    "soi"
+   ],
+   "idea": "L’œuvre dévoile son auteur.",
+   "text": "Toute œuvre d’art est une sorte de confession.",
+   "status": "verif",
+   "who": "",
+   "note": "Aucune source trouvée. À éviter en copie.",
+   "id": "orwell-toute-oeuvre-dart-est-une-sorte-de"
+  },
+  {
+   "type": "amorce",
+   "author": "Hannah Arendt",
+   "work": "Condition de l’homme moderne",
+   "ref": "",
+   "themes": [
+    "soi"
+   ],
+   "idea": "L’homme peut commencer du nouveau.",
+   "text": "Les hommes, bien qu’ils doivent mourir, ne sont pas nés pour mourir, mais pour innover.",
+   "status": "verif",
+   "who": "",
+   "note": "Formulation à contrôler dans ton édition : ta fiche écrit « quoique devant mourir ».",
+   "id": "arendt-les-hommes-bien-quils-doivent-mourir-ne"
+  },
+  {
+   "type": "amorce",
+   "author": "Jean-Paul Sartre",
+   "work": "L’existentialisme est un humanisme",
+   "ref": "",
+   "themes": [
+    "soi"
+   ],
+   "idea": "L’homme est son propre créateur.",
+   "text": "L’homme n’est rien d’autre que ce qu’il se fait.",
+   "status": "verif",
+   "who": "",
+   "note": "Très connue, mais je n’ai pas pu contrôler le texte en ligne.",
+   "id": "sartre-lhomme-nest-rien-dautre-que-ce-quil"
+  }
+ ],
+ "subjects": [
+  {
+   "id": "s-kant-le-genie-est-le-talent-don-naturel",
+   "text": "Le génie est le talent (don naturel) qui donne à l’art ses règles.",
+   "author": "Emmanuel Kant",
+   "work": "Critique de la faculté de juger, § 46",
+   "themes": [
+    "insp",
+    "trav"
+   ],
+   "words": [
+    "génie",
+    "talent",
+    "don",
+    "naturel",
+    "règles",
+    "art"
+   ],
+   "yes": "Le génie ne suit pas des règles : il les invente, et ce pouvoir lui vient de la nature.",
+   "no": "Si la règle vient d’un don, que reste-t-il du travail ? Et un don de la nature est-il la même chose qu’une possession par un dieu ?"
+  },
+  {
+   "id": "s-baudelaire-le-genie-nest-que-lenfance-retrouvee-a",
+   "text": "Le génie n’est que l’enfance retrouvée à volonté.",
+   "author": "Charles Baudelaire",
+   "work": "Le Peintre de la vie moderne",
+   "themes": [
+    "insp",
+    "trav",
+    "sinc"
+   ],
+   "words": [
+    "génie",
+    "enfance",
+    "retrouvée",
+    "volonté"
+   ],
+   "yes": "Créer, c’est voir comme pour la première fois, mais en le décidant.",
+   "no": "La volonté suffit-elle à retrouver ce regard ? L’inspiration peut au contraire échapper à celui qui crée."
+  },
+  {
+   "id": "s-rimbaud-le-poete-se-fait-voyant-par-un",
+   "text": "Le Poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens.",
+   "author": "Arthur Rimbaud",
+   "work": "Lettre à Paul Demeny, 15 mai 1871",
+   "themes": [
+    "insp",
+    "folie",
+    "trav"
+   ],
+   "words": [
+    "poète",
+    "voyant",
+    "long",
+    "raisonné",
+    "dérèglement",
+    "sens"
+   ],
+   "yes": "La vision s’obtient par un effort méthodique, qui bouleverse celui qui crée.",
+   "no": "« Raisonné » et « dérèglement » s’opposent : la méthode maîtrise-t-elle vraiment ce qu’elle déclenche ?"
+  },
+  {
+   "id": "s-nietzsche-il-faut-encore-porter-en-soi-un",
+   "text": "Il faut encore porter en soi un chaos, pour pouvoir mettre au monde une étoile dansante.",
+   "author": "Friedrich Nietzsche",
+   "work": "Ainsi parlait Zarathoustra, Prologue, 5",
+   "themes": [
+    "folie",
+    "insp"
+   ],
+   "words": [
+    "chaos",
+    "étoile",
+    "monde",
+    "désordre"
+   ],
+   "yes": "Le désordre intérieur est la condition d’une œuvre éclatante.",
+   "no": "Le chaos peut aussi empêcher l’œuvre de naître. Un esprit en paix crée-t-il moins ?"
+  },
+  {
+   "id": "s-edison-le-genie-est-fait-dun-pour-cent",
+   "text": "Le génie est fait d’un pour cent d’inspiration et de quatre-vingt-dix-neuf pour cent de transpiration.",
+   "author": "Thomas Edison",
+   "work": "Propos rapporté",
+   "themes": [
+    "trav",
+    "insp"
+   ],
+   "words": [
+    "génie",
+    "inspiration",
+    "transpiration",
+    "travail"
+   ],
+   "yes": "Le travail compte bien plus que l’idée première.",
+   "no": "Le travail peut s’acharner sans aboutir. Et le un pour cent restant est-il remplaçable ?"
+  },
+  {
+   "id": "s-boileau-hatez-vous-lentement-et-sans-perdre-courage",
+   "text": "Hâtez-vous lentement ; et, sans perdre courage, / Vingt fois sur le métier remettez votre ouvrage.",
+   "author": "Nicolas Boileau",
+   "work": "L’Art poétique, chant I",
+   "themes": [
+    "trav",
+    "insp"
+   ],
+   "words": [
+    "lentement",
+    "courage",
+    "métier",
+    "ouvrage",
+    "travail"
+   ],
+   "yes": "L’œuvre naît de la patience et de la reprise.",
+   "no": "Reprendre sans fin peut détruire l’œuvre. Et si elle est dictée par un dieu, qu’y a-t-il à corriger ?"
+  },
+  {
+   "id": "s-valery-un-ouvrage-nest-jamais-acheve-mais-abandonne",
+   "text": "Un ouvrage n’est jamais achevé […] mais abandonné.",
+   "author": "Paul Valéry",
+   "work": "Au sujet du Cimetière marin (1933)",
+   "themes": [
+    "trav",
+    "folie"
+   ],
+   "words": [
+    "ouvrage",
+    "achevé",
+    "abandonné",
+    "finir"
+   ],
+   "yes": "Aucune œuvre n’est parfaite : on s’arrête sans avoir fini.",
+   "no": "Abandonner est-ce choisir ou échouer ? Certaines œuvres semblent pourtant complètes."
+  },
+  {
+   "id": "s-baudelaire-le-beau-est-toujours-bizarre",
+   "text": "Le beau est toujours bizarre.",
+   "author": "Charles Baudelaire",
+   "work": "Curiosités esthétiques (Exposition universelle, 1855)",
+   "themes": [
+    "orig",
+    "publ"
+   ],
+   "words": [
+    "beau",
+    "beauté",
+    "toujours",
+    "bizarre"
+   ],
+   "yes": "La beauté surprend : elle s’écarte de ce que l’on attend.",
+   "no": "Le « toujours » se discute : l’étrange n’est pas forcément beau, et le public peut rejeter les deux."
+  },
+  {
+   "id": "s-eliot-aucun-artiste-na-seul-sa-signification-complete",
+   "text": "Aucun artiste n’a, seul, sa signification complète.",
+   "author": "T. S. Eliot",
+   "work": "La Tradition et le Talent individuel",
+   "themes": [
+    "orig",
+    "trav"
+   ],
+   "words": [
+    "artiste",
+    "seul",
+    "signification",
+    "complète"
+   ],
+   "yes": "Une œuvre prend son sens au milieu de celles qui l’ont précédée.",
+   "no": "Que devient la rupture ? Et comment créer quand on n’a pas de prédécesseurs, ou qu’on en a été privé ?"
+  },
+  {
+   "id": "s-klee-lart-ne-reproduit-pas-le-visible-il",
+   "text": "L’art ne reproduit pas le visible ; il rend visible.",
+   "author": "Paul Klee",
+   "work": "Théorie de l’art moderne",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "words": [
+    "art",
+    "reproduit",
+    "visible",
+    "rend",
+    "voir"
+   ],
+   "yes": "L’art ne copie pas les apparences, il fait voir ce qu’on ne voyait pas.",
+   "no": "L’imitation peut au contraire éloigner du vrai et tromper le regard."
+  },
+  {
+   "id": "s-aristote-la-poesie-est-quelque-chose-de-plus",
+   "text": "La poésie est quelque chose de plus philosophique et de plus élevé que l’histoire.",
+   "author": "Aristote",
+   "work": "Poétique, chap. 9",
+   "themes": [
+    "imit",
+    "sens"
+   ],
+   "words": [
+    "poésie",
+    "philosophique",
+    "élevé",
+    "histoire",
+    "vérité"
+   ],
+   "yes": "La fiction atteint une vérité plus générale que le récit des faits.",
+   "no": "Une fiction peut aussi séduire sans rien connaître de ce dont elle parle."
+  },
+  {
+   "id": "s-zola-une-oeuvre-dart-est-un-coin-de",
+   "text": "Une œuvre d’art est un coin de la création vu à travers un tempérament.",
+   "author": "Émile Zola",
+   "work": "Mes haines (1866)",
+   "themes": [
+    "sinc",
+    "imit"
+   ],
+   "words": [
+    "œuvre",
+    "coin",
+    "création",
+    "vu",
+    "tempérament"
+   ],
+   "yes": "L’œuvre part du réel, mais passe par une personnalité.",
+   "no": "Le tempérament enrichit-il le réel ou le déforme-t-il ? Et l’artiste inspiré a-t-il encore un tempérament à lui ?"
+  },
+  {
+   "id": "s-sartre-lecrivain-est-en-situation-dans-son-epoque",
+   "text": "L’écrivain est en situation dans son époque.",
+   "author": "Jean-Paul Sartre",
+   "work": "Présentation des Temps modernes (1945)",
+   "themes": [
+    "cond",
+    "sens"
+   ],
+   "words": [
+    "écrivain",
+    "situation",
+    "époque"
+   ],
+   "yes": "Nul ne crée hors de son temps ni de ses conditions de vie.",
+   "no": "Être situé, est-ce être déterminé ? L’esprit peut revendiquer sa liberté malgré les contraintes."
+  },
+  {
+   "id": "s-camus-creer-cest-vivre-deux-fois",
+   "text": "Créer, c’est vivre deux fois.",
+   "author": "Albert Camus",
+   "work": "Le Mythe de Sisyphe",
+   "themes": [
+    "soi",
+    "sens",
+    "folie"
+   ],
+   "words": [
+    "créer",
+    "création",
+    "vivre",
+    "vie",
+    "deux"
+   ],
+   "yes": "Créer donne une seconde vie, plus intense.",
+   "no": "Pour certains artistes, l’œuvre prend la place de la vie au lieu de la doubler."
+  }
+ ]
+}
